@@ -4,7 +4,7 @@ Path configurations for the GameBus-HealthBehaviorMining project.
 import os
 import sys
 
-wd = sys._MEIPASS if hasattr(sys, "_MEIPASS") else os.path.abspath(os.path.dirname(__file__))
+wd = sys._MEIPASS if hasattr(sys, "_MEIPASS") else os.path.abspath(".")
 #print(f"Working directory: {wd}")
 #print(f"Current os.getcwd: {os.getcwd()}")
 
